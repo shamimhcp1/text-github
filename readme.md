@@ -1,3 +1,3 @@
 # README.md
 
-A readme file created for the project.
+A readme file created for practice.
